@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #e2479f;
+}
+
+.search-bar {
+  display: flex;
+  gap: 8px;
+  background: #f1f3f6;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+.nav-right {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.nav-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+.search-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* CATEGORY BAR */
+.category-bar {
+  background: #fff;
+  padding: 10px 40px;
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.cat-item {
+  text-decoration: none;
+  color: #555;
+}
+
+.cat-item.active {
+  color: #e2479f;
+  border-bottom: 2px solid #e2479f;
+}
+
+/* MAIN */
+.main {
+  max-width: 1320px;
+  margin: 70px auto 40px;
+  padding: 0 20px;
+}
+
+
+/* HERO */
+.hero {
+  width: 100%;
+  height: 400px;
+  padding: 40px 80px;
+
+  display: flex;
+  align-items: center;
+
+  color: #fff;
+  position: relative;
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 35%;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.15),
+    rgba(0,0,0,0.15)
+  );
+}
+
+.hero-content {
+  position: relative;
+  max-width: 520px;
+}
+
+
+.hero-content h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.hero-content p {
+  font-size: 25px;
+}
+/* HERO IMAGES */
+.hero-ethnic {
+  background-image: url("images/hero.jpg");
+}
+
+.hero-western {
+  background-image: url("images/hero/western-hero.jpg");
+}
+
+.hero-men {
+  background-image: url("images/hero/men-hero.jpg");
+}
+
+.hero-kids {
+  background-image: url("images/hero/kids-hero.jpg");
+}
+
+/* HERO IMAGES */
+
+.hero-ethnic { background-image: url("images/hero.jpg"); }
+.hero-western { background-image: url("images/hero/western-hero.jpg"); }
+.hero-men { background-image: url("images/hero/men-hero.jpg"); }
+.hero-kids { background-image: url("images/hero/kids-hero.jpg"); }
+
+/* PRODUCTS */
+.section {
+  margin-top: 32px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+
+
+.product-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.product-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+.product-title {
+  font-size: 18px;
+}
+
+.product-price {
+  font-weight: 600;
+}
+
+.btn-primary{
+  color: white;
+  background-color: #e2479f;
+  height: 40px;
+  width: 50%;
+  font-size: 120%
+}
